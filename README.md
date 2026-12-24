@@ -16,6 +16,12 @@ Versão de teste para Android TV a partir do Android 8.
 
 ## Instalação
 
+[Descarregar XavierTV-0.30.apk](https://raw.githubusercontent.com/xaviluisxavier/Xavier-TV-Plus/main/XavierTV-0.30.apk)
+
+SHA-256 `6a71058c872f0fc594aade22d8be896967faa1db904f0eb769ca0a5514b024e7`
+
+<!-- xavier 30 XavierTV-0.30.apk 6a71058c872f0fc594aade22d8be896967faa1db904f0eb769ca0a5514b024e7 -->
+
 Instala o APK sobre a versão anterior da Xavier TV Plus. A partir da 0.30, a app consulta este repositório, descarrega versões posteriores e verifica o ficheiro, o identificador, a versão e a assinatura antes de pedir a instalação ao Android. Podes desativar as consultas em Definições → Mais → Atualizações.
 
 A aplicação não fornece canais nem contas. Usa apenas fontes autorizadas. Esta versão passou por testes automáticos e ainda precisa de validação prolongada em hardware real.

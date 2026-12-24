@@ -1,27 +1,23 @@
-# Xavier TV Plus 0.30
+# Xavier TV Plus 0.31
 
-Versão de teste para Android TV a partir do Android 8.
+[Descarregar XavierTV-0.31.apk](https://raw.githubusercontent.com/xaviluisxavier/Xavier-TV-Plus/main/XavierTV-0.31.apk)
 
-## Reprodução
+SHA-256 `6f22b773caee2943eb29fa2464cd1fcc1ffcfec7ad210526fa383e299d9b3661`
 
-- A app volta a tentar a ligação com intervalos maiores em falhas temporárias prolongadas. As recusas de acesso mantêm um limite de tentativas.
-- A comparação de TS e HLS considera também as interrupções durante a emissão. A recuperação do buffer usa a estimativa de largura de banda. Em HLS com várias qualidades, o leitor pode baixar temporariamente a resolução.
-- O leitor tenta recuperar se detetar um desvio persistente entre o vídeo e o relógio de reprodução. Um erro de sincronização presente na fonte pode continuar visível.
+<!-- xavier 31 XavierTV-0.31.apk 6f22b773caee2943eb29fa2464cd1fcc1ffcfec7ad210526fa383e299d9b3661 -->
 
-## Navegação
+## Novo menu Mais
 
-- Em Definições → Mais → Ecrã inicial e navegação, escolhe as preferências de cada perfil. A prévia silenciosa de canais é opcional e utiliza uma ligação de vídeo.
-- Em Filmes e Séries, prime INFO para consultar a ficha. A descrição, classificação e duração dependem do fornecedor.
-- Em Mais → Jogos favoritos e alertas, escolhe até seis equipas por perfil. Com a app aberta, os avisos usam o calendário da ESPN, sem mostrar resultados. A cobertura depende da competição e da disponibilidade da ESPN.
+- No início, abre **Definições → Mais**. As opções estão divididas em Biblioteca, Reprodução, Ferramentas e Sistema.
+- Durante a emissão, abre **Opções → Mais**. A secção Direto reúne o guia, o canal anterior, a pausa local, a gravação e a fixação do canal.
+- Usa **← →** para mudar de secção e **↑ ↓** para escolher. A posição é guardada em cada secção enquanto o menu estiver aberto.
+- **OK** altera os interruptores sem fechar o painel. **Voltar** fecha o menu.
+- Desligar Ressincronização automática equivale à antiga opção Apenas avisar de desvio do vídeo.
 
-## Instalação
+## Atualizar
 
-[Descarregar XavierTV-0.30.apk](https://raw.githubusercontent.com/xaviluisxavier/Xavier-TV-Plus/main/XavierTV-0.30.apk)
+Na 0.30, abre **Definições → Mais → Atualizações → Verificar agora** e confirma a instalação no Android. A partir da 0.31, as atualizações ficam em **Mais → Sistema**.
 
-SHA-256 `6a71058c872f0fc594aade22d8be896967faa1db904f0eb769ca0a5514b024e7`
+A versão 0.31 mantém a assinatura da 0.30. Os testes automáticos de navegação passaram. A apresentação em hardware real ainda precisa de validação. A aplicação não fornece canais nem contas.
 
-<!-- xavier 30 XavierTV-0.30.apk 6a71058c872f0fc594aade22d8be896967faa1db904f0eb769ca0a5514b024e7 -->
-
-Instala o APK sobre a versão anterior da Xavier TV Plus. A partir da 0.30, a app consulta este repositório, descarrega versões posteriores e verifica o ficheiro, o identificador, a versão e a assinatura antes de pedir a instalação ao Android. Podes desativar as consultas em Definições → Mais → Atualizações.
-
-A aplicação não fornece canais nem contas. Usa apenas fontes autorizadas. Esta versão passou por testes automáticos e ainda precisa de validação prolongada em hardware real.
+[Versão anterior 0.30](./XavierTV-0.30.apk)

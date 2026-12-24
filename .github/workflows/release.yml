@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'XavierTV-*.apk'
+      - '.github/workflows/release.yml'
       - 'README.md'
   workflow_dispatch:
 permissions:
@@ -25,7 +25,7 @@ jobs:
           set -euo pipefail
           repo="$GITHUB_REPOSITORY"
           fetch_file() {
-            gh api "repos/$repo/contents/$1?ref=$GITHUB_SHA" -H 'Accept: application/vnd.github.raw+json' > "$1"
+            curl --fail --silent --show-error --retry 4 --retry-all-errors --max-time 60 --output "$1" "https://raw.githubusercontent.com/$repo/$GITHUB_SHA/$1"
           }
           fetch_file README.md
           python3 - <<'PY'

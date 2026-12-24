@@ -1,24 +1,25 @@
-# Xavier TV Plus 0.32
+# Xavier TV Plus 0.33
 
-[Descarregar XavierTV-0.32.apk](https://raw.githubusercontent.com/xaviluisxavier/Xavier-TV-Plus/main/XavierTV-0.32.apk)
+[GitHub Releases](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases) · [Descarregar o APK 0.33](https://raw.githubusercontent.com/xaviluisxavier/Xavier-TV-Plus/main/XavierTV-0.33.apk)
 
-SHA-256 `3fd43e6e5aaccf029fb29fd4bac9567fc1a34fc135a26802e58d9f9e81cc5f2f`
+## Novidades
 
-<!-- xavier 32 XavierTV-0.32.apk 3fd43e6e5aaccf029fb29fd4bac9567fc1a34fc135a26802e58d9f9e81cc5f2f -->
+- A app passa a procurar atualizações estáveis no GitHub Releases.
+- Antes de instalar uma atualização, podes ler as novidades e escolher Mais tarde.
+- Podes consultar as novidades da versão instalada em Definições → Mais → Sistema → Atualizações.
+- O aviso de instalação espera até saíres do leitor.
 
-## Ligar o TMDB pelo telemóvel
+## Instalação
 
-1. Na TV, abre **Definições → Mais → Sistema → Configurar TMDB → Ligar pelo telemóvel**.
-2. Liga o telemóvel à mesma rede privada da box e lê o QR. A página local é servida por HTTP. Usa apenas uma rede de confiança.
-3. Cola o teu **API Read Access Token** e toca em **Enviar para a TV**.
-4. Confirma **Validar e guardar** na box. A app valida o token no TMDB e guarda-o cifrado apenas no perfil ativo. Se a validação falhar, o token anterior permanece.
+Na 0.32, abre **Definições → Mais → Sistema → Atualizações → Verificar agora** e confirma a instalação no Android. A nova janela de novidades fica disponível a partir da 0.33.
 
-O QR é de utilização única e expira após três minutos. Não partilhes o QR ou o token. Também podes testar a ligação e remover o token nas definições do TMDB.
+A versão 0.33 mantém o mesmo certificado de assinatura. A app verifica o ficheiro, o identificador, a versão e a assinatura antes de propor a instalação. A publicação na branch main mantém a compatibilidade com as versões 0.30 a 0.32.
 
-## Atualizar
+## Verificação
 
-Na 0.31, abre **Definições → Mais → Sistema → Atualizações → Verificar agora** e confirma a instalação no Android.
+SHA-256 `3d33aa92b34b3f507619e4d7bb77ae3a7f0e3ea627430e55c512935520a5feb2`
 
-A versão 0.32 mantém a assinatura da 0.31. O envio local foi testado com dados fictícios. A aplicação não fornece canais, tokens nem contas.
+<!-- xavier 33 XavierTV-0.33.apk 3d33aa92b34b3f507619e4d7bb77ae3a7f0e3ea627430e55c512935520a5feb2 -->
 
-[Versão anterior 0.31](./XavierTV-0.31.apk)
+[Versão anterior 0.32](./XavierTV-0.32.apk)
+

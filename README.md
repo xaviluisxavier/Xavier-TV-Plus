@@ -1,19 +1,19 @@
-# Xavier TV Plus 0.38
+# Xavier TV Plus 0.39
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v0.38/XavierTV-0.38.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v0.39/XavierTV-0.39.apk)
 
 ## Novidades
 
-- Personaliza o início em Definições → Suporte → Aspeto e início. Pré-visualiza a paleta, a transparência, os cantos, os cartões e os quatro atalhos.
-- Barra de reprodução com progresso e transição suave. Fundos de filmes e séries conforme o catálogo ou TMDB. Tratamento de logótipos com fundo uniforme.
-- No guia, usa 4 e 6 para mudar de dia e 5 para voltar a agora. A cobertura depende do fornecedor.
-- A mudança de canal pode arrancar com menos reserva após boas medições de receção. A recuperação adapta-se a quebras do fluxo e tenta reativar a faixa de vídeo sem mudar de canal.
-- Alerta de possível perda de áudio. Em RAM e teste de 24 h, consulta a média até ao primeiro fotograma e os dados térmicos disponibilizados pelo Android. As 24 h foram simuladas. Falta a validação em equipamento real.
+- Definições → Gestão reúne coleções, legendas, imagens, ícones e atividade dos canais. Prime MENU sobre um item para organizar. Tema Preto OLED em Suporte → Aspeto e início.
+- Pastas de favoritos e listas para ver mais tarde. Pesquisa por ator, realizador e género quando o catálogo inclui esses campos. Avisos de introdução e créditos com marcadores disponíveis.
+- Classificação e dados recebidos por canal, recuperação de áudio e diagnóstico local. Teste opcional ao router. A validação de 24 h em equipamento real está pendente.
+- Central desportiva com jogos por dia, calendário dos favoritos e canais identificados pelo guia. Melhor reconhecimento de datas de repetições.
+- Cópia diária local cifrada com a app aberta. Combinação de adições a favoritos opcional por ficheiro partilhado. Comando por QR com 14 ações.
 
 ## Instalação
 
-Na 0.37 abre Definições → Sistema → Atualizações → Verificar agora. Confirma a instalação no Android sem desinstalar a versão anterior.
+Na 0.38 abre Definições → Sistema → Atualizações → Verificar agora. Confirma a instalação no Android sem desinstalar a versão anterior.
 
-SHA-256 `8003912a8dbecd4680fa9e16d2980e3c75e606aaa83b36cacf9f81b4d396e341`
+SHA-256 `76a5e3a6502abebd8ef9a04e02d15ca558240a90996e493584e8cc3bebb8f8bd`
 
-<!-- xavier 38 XavierTV-0.38.apk 8003912a8dbecd4680fa9e16d2980e3c75e606aaa83b36cacf9f81b4d396e341 -->
+<!-- xavier 39 XavierTV-0.39.apk 76a5e3a6502abebd8ef9a04e02d15ca558240a90996e493584e8cc3bebb8f8bd -->

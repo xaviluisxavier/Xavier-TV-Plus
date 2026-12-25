@@ -1,21 +1,20 @@
-# Xavier TV Plus 1.0
+# Xavier TV Plus 1.1
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.0/XavierTV-1.0.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.1/XavierTV-1.1.apk)
 
 ## Novidades
 
-- Abre a ficha de um filme e seleciona Trailer. Usa OK para pausar ou continuar e Voltar para regressar à ficha. A disponibilidade depende do catálogo, do WebView e das permissões do vídeo no YouTube.
-- Escolhe português ou inglês e configura a imagem na primeira abertura. Podes conservar as definições anteriores.
-- Em Sistema, Sobre reúne versão, suporte e privacidade. Usa Voltar ou o X para fechar o menu.
-- Os erros de reprodução apresentam sugestões e opções para tentares novamente.
-- Instala a 1.0 manualmente sobre a RC3. Depois, procura novas versões em Definições → Sistema → Atualizações.
+- Na NBA, a aplicação usa o título que está no ecrã para identificar as equipas. Abre Opções → Canais → Jogo.
+- Se a ESPN falhar, a aplicação tenta obter os dados diretamente da NBA.com. Esta alternativa também funciona na lista de jogos em direto.
+- O painel indica o tempo de espera da proteção contra spoilers. O resultado e o relógio do jogo continuam ocultos.
+- Se a consulta falhar, podes tentar novamente sem mudar de canal.
 
 ## Instalação
 
-Android 8 ou posterior. O APK mantém o pacote e o certificado da RC3. A edição 0.47 pertence a outro pacote e fica instalada em separado. Não desinstales a tua versão anterior sem guardar os dados. A aplicação não fornece canais. Usa apenas conteúdos autorizados e prefere HTTPS.
+Na versão 1.0, abre Definições → Sistema → Atualizações e confirma a instalação no Android. Se ainda estiveres na RC3, instala o APK manualmente sobre a aplicação atual. A 0.47 pertence a outro pacote.
 
-Testes locais concluídos. A reprodução na Formuler e a cobertura integral da tradução ainda precisam de validação na TV.
+Os testes locais usaram respostas de ambas as fontes. A disponibilidade depende da rede e dos serviços. A reprodução e a consulta de estatísticas na Formuler ainda precisam de validação. A aplicação não fornece canais. Usa apenas conteúdos autorizados.
 
-SHA-256 `020f9e2a2a19ae7b10fa9561b77c04768030a63f3731ce0b0ad2fea62df995e1`
+SHA-256 `0ade9cae3a4cf0164047283ab02dbed221d285abd99bea9cba0bac55078887ac`
 
-<!-- xavier 55 XavierTV-1.0.apk 020f9e2a2a19ae7b10fa9561b77c04768030a63f3731ce0b0ad2fea62df995e1 -->
+<!-- xavier 56 XavierTV-1.1.apk 0ade9cae3a4cf0164047283ab02dbed221d285abd99bea9cba0bac55078887ac -->

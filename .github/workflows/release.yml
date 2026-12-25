@@ -48,10 +48,10 @@ jobs:
           tools="$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -1)"
           "$tools" verify --print-certs-pem "$apk" > cert.txt
           openssl x509 -in cert.txt -outform DER -out signer.der
-          echo 'e4ccb9d19f3ce840b02ed2105f3dfa35156f4cf98fc1e50f4aeb3bc299ec22a9  signer.der' | sha256sum --check
+          echo '0c9d993858396d79d86faa43b07f7bd71f6c5f021063767c3f247b1c2cccbcf5  signer.der' | sha256sum --check
           "$(dirname "$tools")/aapt" dump badging "$apk" > package.txt
           head -1 package.txt
-          grep -F "package: name='pt.xavier.tv.plus' versionCode='$code' versionName='$version'" package.txt
+          grep -F "package: name='pt.xavier.tv.pilot' versionCode='$code' versionName='$version'" package.txt
           if gh release view "$tag" --repo "$repo" >/dev/null 2>&1; then
             gh release download "$tag" --repo "$repo" -p "$apk" -D previous
             cmp "$apk" "previous/$apk"

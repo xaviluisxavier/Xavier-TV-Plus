@@ -1,20 +1,23 @@
-# Xavier TV Plus 0.46
+# Xavier TV Plus 0.47
 
-[Descarregar o APK assinado](https://raw.githubusercontent.com/xaviluisxavier/Xavier-TV-Plus/main/plus/XavierTV-0.46.apk)
+[Descarregar o APK assinado](https://raw.githubusercontent.com/xaviluisxavier/Xavier-TV-Plus/main/plus/XavierTV-0.47.apk)
 
-A primeira instalação desta edição é manual. Podes manter a 0.45 e a edição de teste. Guarda uma cópia do perfil antigo, inicia sessão na mesma conta na nova aplicação e restaura a cópia. As palavras-passe ficam fora da cópia.
+Esta edição pública atualiza a 0.46 e não pede uma licença de ativação. Não inclui subscrições IPTV.
 
 ## Novidades
 
-- Pesquisa com botões separados e navegação pelo comando.
-- Ferramentas de diagnóstico reunidas em Suporte.
-- NBA com identificação pelo título ou descrição e alternativa para estatísticas em direto.
-- Reutilização de ligações, gestão da reserva de vídeo e recuperação do áudio. A emissão continua a ser escolhida por ti.
+- Boas-vindas e início de sessão sem o teste de 50 fps.
+- Menu técnico em Suporte, com diagnóstico e serviços opcionais.
+- Política de privacidade e eliminação dos dados da TV em Sistema.
+- Aviso antes de entrar por HTTP, incluindo nos perfis guardados e no acesso por QR.
+- Mensagens de erro mais simples.
 
 ## Atualizações
 
-Definições → Sistema → Atualizações. Esta edição consulta a pasta plus. O Android pede a confirmação final. Testes locais concluídos. Validação prolongada em equipamento real pendente.
+Definições → Sistema → Atualizações. Confirma a instalação no Android. Se usas uma versão anterior à 0.46, guarda uma cópia do perfil antes de instalar esta edição em separado.
 
-SHA-256 adb51fbf2a0e508d4d1cbd4ced1f43a5bef0e3ba8bd626446a87f413d9ff1932
+A eliminação local afeta todos os perfis da app. Cópias e gravações externas têm de ser removidas em separado. Prefere HTTPS e usa o QR apenas numa rede privada de confiança. Testes locais concluídos. Validação prolongada na box pendente.
 
-<!-- xavier 46 XavierTV-0.46.apk adb51fbf2a0e508d4d1cbd4ced1f43a5bef0e3ba8bd626446a87f413d9ff1932 -->
+SHA-256 e80ed63561986fa715fa93bf807f47cf7a761584330b66c46e14b9e668e9b28e
+
+<!-- xavier 47 XavierTV-0.47.apk e80ed63561986fa715fa93bf807f47cf7a761584330b66c46e14b9e668e9b28e -->

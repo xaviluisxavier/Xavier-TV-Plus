@@ -1,17 +1,17 @@
-# Xavier TV Plus 0.42
+# Xavier TV Plus 0.43
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v0.42/XavierTV-0.42.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v0.43/XavierTV-0.43.apk)
 
 ## Novidades
 
-- No guia, MENU permite saltar para outra hora e abrir a agenda.
-- Escolhe a duração de uma gravação imediata ou acrescenta margem ao horário previsto, até 3 h no total. Mantém-se uma gravação de cada vez.
-- A pausa local indica o tempo guardado e o atraso aproximado. Há novos saltos de um minuto para a frente e cinco para trás.
+- Em Gestão → Coleções pesquisa por título, ano, ator, realizador ou género. Podes limitar os resultados a filmes ou séries.
+- A lista de episódios mostra quantos já viste e permite abrir o primeiro por ver.
+- A Central desportiva filtra jogos que começam nas próximas duas horas e repetições assinaladas no guia nas próximas 24 horas. Podes agendar uma gravação a partir da ficha.
 
 ## Instalação
 
 Abre Definições → Sistema → Atualizações → Verificar agora. Instala por cima da versão anterior. Testes locais concluídos. Validação real na Formuler pendente.
 
-SHA-256 `5002140d6f3072186b42904841ac38004b1fdbe00ab5faded34e660e8ade50f7`
+SHA-256 `20062f131adc0d40f17a8e262d9cb8aa624f03d2e4d9657e332c29180277c924`
 
-<!-- xavier 42 XavierTV-0.42.apk 5002140d6f3072186b42904841ac38004b1fdbe00ab5faded34e660e8ade50f7 -->
+<!-- xavier 43 XavierTV-0.43.apk 20062f131adc0d40f17a8e262d9cb8aa624f03d2e4d9657e332c29180277c924 -->

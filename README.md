@@ -1,20 +1,21 @@
-# Xavier TV Plus 1.1
+# Xavier TV Plus 1.2
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.1/XavierTV-1.1.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.2/XavierTV-1.2.apk)
 
 ## Novidades
 
-- Na NBA, a aplicação usa o título que está no ecrã para identificar as equipas. Abre Opções → Canais → Jogo.
-- Se a ESPN falhar, a aplicação tenta obter os dados diretamente da NBA.com. Esta alternativa também funciona na lista de jogos em direto.
-- O painel indica o tempo de espera da proteção contra spoilers. O resultado e o relógio do jogo continuam ocultos.
-- Se a consulta falhar, podes tentar novamente sem mudar de canal.
+- A página de estatísticas deixa de mudar sozinha. Usa ← e → para mudar de página e ↓ para abrir os controlos. Com dois jogos, as setas percorrem os dois painéis em conjunto.
+- O fundo do painel está mais transparente.
+- As estatísticas em direto aparecem 25 segundos após a receção dos dados, tanto num ecrã como em dois.
+- O painel mantém os números anteriores enquanto espera pela atualização. O resultado e o relógio continuam ocultos.
+- Foram retiradas a margem adicional e a sincronização com o relógio do jogo. O vídeo e as repetições mantêm o comportamento anterior.
 
 ## Instalação
 
-Na versão 1.0, abre Definições → Sistema → Atualizações e confirma a instalação no Android. Se ainda estiveres na RC3, instala o APK manualmente sobre a aplicação atual. A 0.47 pertence a outro pacote.
+Na versão 1.0 ou 1.1, abre Definições → Sistema → Atualizações e confirma a instalação no Android. Se ainda estiveres na RC3, instala o APK manualmente sobre a aplicação atual. A 0.47 pertence a outro pacote.
 
-Os testes locais usaram respostas de ambas as fontes. A disponibilidade depende da rede e dos serviços. A reprodução e a consulta de estatísticas na Formuler ainda precisam de validação. A aplicação não fornece canais. Usa apenas conteúdos autorizados.
+Os testes locais verificaram o atraso dos dois painéis. A disponibilidade e o momento de chegada dos dados dependem da fonte e da rede. A aplicação não fornece canais. Usa apenas conteúdos autorizados.
 
-SHA-256 `0ade9cae3a4cf0164047283ab02dbed221d285abd99bea9cba0bac55078887ac`
+SHA-256 `986004f21dc55dcebee62a418f612d0085c9dacb60e66ab81d8477f641005fd3`
 
-<!-- xavier 56 XavierTV-1.1.apk 0ade9cae3a4cf0164047283ab02dbed221d285abd99bea9cba0bac55078887ac -->
+<!-- xavier 57 XavierTV-1.2.apk 986004f21dc55dcebee62a418f612d0085c9dacb60e66ab81d8477f641005fd3 -->

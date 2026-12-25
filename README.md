@@ -1,19 +1,17 @@
-# Xavier TV Plus 0.40
+# Xavier TV Plus 0.41
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v0.40/XavierTV-0.40.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v0.41/XavierTV-0.41.apk)
 
 ## Novidades
 
-- O leitor aprende a preferência TS/HLS e ajusta a margem de buffer após paragens por perfil, canal e rede.
-- Ao mudar entre Ethernet e Wi-Fi, tenta recuperar emissões interrompidas nos dois ecrãs sem trocar de canal.
-- Em Gestão → Motor de reprodução podes ver receção, fluxo, desvio do vídeo face ao relógio do leitor e estado da VPN local. A VPN do router requer confirmação no router.
-- Desempenho máximo é opcional e adia cópias, pesquisas de atualizações e consultas automáticas ao calendário durante a reprodução.
-- A comparação de descodificadores usa fotogramas apresentados e perdidos durante a sessão com um ecrã. Os testes de 24 horas foram simulados.
+- Em Suporte → Aspeto e início escolhe Clássica, Cinema ou Compacta com pré-visualização por perfil.
+- Ajusta o destaque do comando e o movimento dos cartões. Os cantos das imagens acompanham a forma escolhida.
+- Podes repor a aparência inicial antes de guardar. Voltar cancela a edição.
 
 ## Instalação
 
-Na 0.39 abre Definições → Sistema → Atualizações → Verificar agora. Instala por cima da versão anterior.
+Abre Definições → Sistema → Atualizações → Verificar agora. Instala por cima da versão anterior. Testes locais concluídos. Validação real na Formuler pendente.
 
-SHA-256 `fa1125ec7519a38348e5eb2851e1460787b4302b874df3d99c51ad7c11bdda59`
+SHA-256 `5ad7518019443e8491b4c88ffac1ec993283c2fc0b03657856ee6a98fe9d4be7`
 
-<!-- xavier 40 XavierTV-0.40.apk fa1125ec7519a38348e5eb2851e1460787b4302b874df3d99c51ad7c11bdda59 -->
+<!-- xavier 41 XavierTV-0.41.apk 5ad7518019443e8491b4c88ffac1ec993283c2fc0b03657856ee6a98fe9d4be7 -->

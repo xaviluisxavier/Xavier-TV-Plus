@@ -1,18 +1,18 @@
-# Xavier TV Plus 0.44
+# Xavier TV Plus 0.45
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v0.44/XavierTV-0.44.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v0.45/XavierTV-0.45.apk)
 
 ## Novidades
 
-- Em Suporte → RAM e teste de 24 h podes consultar os três últimos ensaios terminados na box.
-- O relatório distingue reprodução acumulada, maior período contínuo, número e duração de esperas, interrupções e pico de memória.
-- Mediana e P95 mostram o tempo até à primeira imagem nas últimas 100 aberturas de canais durante o teste.
-- Correções na pesquisa por título e na contagem de fotogramas perdidos. A validação de 24 horas na Formuler continua pendente.
+- Guarda o teste em curso antes de instalar. A atualização reinicia a app.
+- O leitor pode antecipar a primeira recuperação após 10 s sem dados com o buffer quase vazio, mantendo o canal escolhido.
+- O teste separa arranque e pausas durante a emissão. O painel agrupa os resultados, a ligação e a memória.
+- O diagnóstico local mostra receção e buffer antes das interrupções e pistas sobre a causa.
 
 ## Instalação
 
-Abre Definições → Sistema → Atualizações → Verificar agora. Instala por cima da versão anterior. Testes locais concluídos. Validação real na Formuler pendente.
+Definições → Sistema → Atualizações → Verificar agora. Testes locais concluídos. Validação real na Formuler pendente.
 
-SHA-256 `6814c2e76757b213d8d6e073691f79c685125655cf756b70208f3fdd234d9e87`
+SHA-256 `bebd586d76bb8405f64f5e177ac5eb4dc613e978b3ae96c6b64ae4051f634029`
 
-<!-- xavier 44 XavierTV-0.44.apk 6814c2e76757b213d8d6e073691f79c685125655cf756b70208f3fdd234d9e87 -->
+<!-- xavier 45 XavierTV-0.45.apk bebd586d76bb8405f64f5e177ac5eb4dc613e978b3ae96c6b64ae4051f634029 -->

@@ -1,20 +1,19 @@
-# Xavier TV Plus 1.5
+# Xavier TV Plus 1.6
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.5/XavierTV-1.5.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.6/XavierTV-1.6.apk)
 
 ## Novidades
 
-- Cola um link Xtream ou três linhas com servidor, utilizador e palavra-passe no próprio dispositivo.
-- Usa o QR local na mesma rede. O novo QR pela Internet e o código de seis dígitos dependem da ativação do serviço Cloudflare. Confirma a referência nos dois ecrãs antes de enviar.
-- Comando tátil no catálogo e no leitor em dispositivos Android com ecrã tátil compatíveis.
-- Ícones nas definições, perfis e opções de imagem. O TMDB continua individual por perfil.
+- Corrigida a ligação ao servidor de emparelhamento por QR e código de seis dígitos. O telemóvel e a TV podem estar em redes diferentes.
+- Compara a referência nos dois ecrãs antes de enviar os dados. O código expira ao fim de três minutos.
+- Mantêm-se o QR local e a introdução direta dos dados Xtream.
 
 ## Instalação
 
-Nas versões 1.0 a 1.4, abre Definições → Sistema → Atualizações e confirma a instalação no Android. Se ainda estiveres na RC3, instala o APK manualmente sobre a aplicação atual. A 0.47 pertence a outro pacote.
+Na versão 1.5, abre Definições → Sistema → Atualizações e confirma a instalação no Android. Também podes instalar o APK sobre a 1.5 sem a desinstalar.
 
-Os testes de emparelhamento decorreram em ambiente local. A validação no BlueStacks, na Formuler e no serviço de produção continua pendente. Se a ligação pela Internet estiver indisponível, usa a entrada direta ou o QR local. A aplicação não fornece canais. Usa apenas conteúdos autorizados.
+Testámos os dois métodos com dados fictícios no serviço publicado e com as classes Java de emparelhamento. Falta a confirmação em dispositivos reais. A aplicação não fornece canais. Usa apenas conteúdos autorizados.
 
-SHA-256 `2f20df17f0388bde3944c999b93a17de47fe177950cd1951c95a10cf248cb30b`
+SHA-256 `5fe7edee07a50cc05a0d78c34e1b384e96a174dc1eb1a4996bb3382e9e718742`
 
-<!-- xavier 60 XavierTV-1.5.apk 2f20df17f0388bde3944c999b93a17de47fe177950cd1951c95a10cf248cb30b -->
+<!-- xavier 61 XavierTV-1.6.apk 5fe7edee07a50cc05a0d78c34e1b384e96a174dc1eb1a4996bb3382e9e718742 -->

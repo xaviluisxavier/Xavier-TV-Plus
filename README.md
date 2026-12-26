@@ -1,19 +1,19 @@
-# Xavier TV Plus 1.7
+# Xavier TV Plus 1.8
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.7/XavierTV-1.7.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.8/XavierTV-1.8.apk)
 
 ## Novidades
 
-- Melhor reconhecimento de Aston Villa, Leeds United e das abreviaturas usadas no guia.
-- Quando a app identifica a Premier League mas não consegue confirmar as equipas, podes escolher entre os jogos em direto que a ESPN disponibiliza.
-- Mensagens distintas para falhas da ESPN e ausência de partidas em direto.
+- Ícones vetoriais a preto e branco nos menus, perfis, entrada por QR e configuração da imagem.
+- Após uma recusa HTTP 403 da ESPN, a aplicação aguarda um minuto antes de repetir o mesmo pedido.
+- Na pesquisa de futebol, podes configurar a API-Football como alternativa quando a ESPN recusa o acesso. A disponibilidade depende do plano, cobertura e quota da tua conta.
 
 ## Instalação
 
-Na versão 1.6, abre Definições → Sistema → Atualizações e confirma a instalação no Android. Também podes instalar o APK sobre a 1.6.
+Na versão 1.7, abre Definições → Sistema → Atualizações e confirma a instalação no Android. Também podes instalar o APK sobre a 1.7.
 
-Teste com dados reais da ESPN em cinco variantes de título. A validação na Formuler continua pendente. A disponibilidade das estatísticas depende do guia e da fonte.
+A atualização não remove restrições de acesso da ESPN. A validação visual na Formuler continua pendente. A aplicação não fornece canais. Usa apenas conteúdos autorizados.
 
-SHA-256 `316d360c15a5e8a698e25eb6906f2b9c332958a9a27e1b35fde682202d26e4a6`
+SHA-256 `6e1de394b6b034a62e141a7ef9d3607820753baa6f577ae39654e6587eb7475a`
 
-<!-- xavier 62 XavierTV-1.7.apk 316d360c15a5e8a698e25eb6906f2b9c332958a9a27e1b35fde682202d26e4a6 -->
+<!-- xavier 63 XavierTV-1.8.apk 6e1de394b6b034a62e141a7ef9d3607820753baa6f577ae39654e6587eb7475a -->

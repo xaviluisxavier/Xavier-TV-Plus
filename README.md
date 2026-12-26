@@ -1,19 +1,20 @@
-# Xavier TV Plus 1.13
+# Xavier TV Plus 1.14
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.13/XavierTV-1.13.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.14/XavierTV-1.14.apk)
 
 ## Novidades
 
-- Liberta recursos de menus, imagens e pré-visualizações ao iniciar a reprodução ou fechar os painéis.
-- As pesquisas automáticas de alertas consultam até seis canais durante a reprodução estável. Se algum ecrã tiver pouca reserva ou a ligação estiver congestionada, a app adia novos pedidos.
-- Desempenho máximo adia pesquisas automáticas, sincronização de favoritos e cópias de segurança durante a reprodução. Mantém os avisos já agendados.
+- Novo ecrã inicial, listas e grelhas adaptáveis em telemóveis e tablets. Navegação vertical ou horizontal e vídeo em paisagem.
+- Controlos por toque no leitor e no guia TV. Desliza para cima no vídeo para abrir as ações.
+- Teclas de página, pesquisa e guia no comando. Ícones monocromáticos e transições consistentes.
+- Fichas de filmes e séries com sinopse completa, progresso, favoritos e trailer quando disponível.
 
 ## Instalação
 
-Abre Definições → Sistema → Atualizações. Para ativar o modo opcional, abre Suporte → Menu técnico → Reprodução → Desempenho máximo.
+Abre Definições → Sistema → Atualizações e confirma a instalação no Android.
 
-Testes locais com simulações. O impacto na memória e na fluidez ainda não foi medido numa Formuler.
+Testes locais da lógica de navegação e do cálculo das grelhas. A apresentação em dispositivos físicos ainda requer validação.
 
-SHA-256 `b3e4a835cdd6a7f49f170f2db9e6087181783b8529b7c0af9db4dc1737411333`
+SHA-256 `a42543113437af4f73b9ad088ee4102c5173aa4ba7ce665dfed5ad81cf58233c`
 
-<!-- xavier 68 XavierTV-1.13.apk b3e4a835cdd6a7f49f170f2db9e6087181783b8529b7c0af9db4dc1737411333 -->
+<!-- xavier 69 XavierTV-1.14.apk a42543113437af4f73b9ad088ee4102c5173aa4ba7ce665dfed5ad81cf58233c -->

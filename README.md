@@ -1,19 +1,19 @@
-# Xavier TV Plus 1.6
+# Xavier TV Plus 1.7
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.6/XavierTV-1.6.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.7/XavierTV-1.7.apk)
 
 ## Novidades
 
-- Corrigida a ligação ao servidor de emparelhamento por QR e código de seis dígitos. O telemóvel e a TV podem estar em redes diferentes.
-- Compara a referência nos dois ecrãs antes de enviar os dados. O código expira ao fim de três minutos.
-- Mantêm-se o QR local e a introdução direta dos dados Xtream.
+- Melhor reconhecimento de Aston Villa, Leeds United e das abreviaturas usadas no guia.
+- Quando a app identifica a Premier League mas não consegue confirmar as equipas, podes escolher entre os jogos em direto que a ESPN disponibiliza.
+- Mensagens distintas para falhas da ESPN e ausência de partidas em direto.
 
 ## Instalação
 
-Na versão 1.5, abre Definições → Sistema → Atualizações e confirma a instalação no Android. Também podes instalar o APK sobre a 1.5 sem a desinstalar.
+Na versão 1.6, abre Definições → Sistema → Atualizações e confirma a instalação no Android. Também podes instalar o APK sobre a 1.6.
 
-Testámos os dois métodos com dados fictícios no serviço publicado e com as classes Java de emparelhamento. Falta a confirmação em dispositivos reais. A aplicação não fornece canais. Usa apenas conteúdos autorizados.
+Teste com dados reais da ESPN em cinco variantes de título. A validação na Formuler continua pendente. A disponibilidade das estatísticas depende do guia e da fonte.
 
-SHA-256 `5fe7edee07a50cc05a0d78c34e1b384e96a174dc1eb1a4996bb3382e9e718742`
+SHA-256 `316d360c15a5e8a698e25eb6906f2b9c332958a9a27e1b35fde682202d26e4a6`
 
-<!-- xavier 61 XavierTV-1.6.apk 5fe7edee07a50cc05a0d78c34e1b384e96a174dc1eb1a4996bb3382e9e718742 -->
+<!-- xavier 62 XavierTV-1.7.apk 316d360c15a5e8a698e25eb6906f2b9c332958a9a27e1b35fde682202d26e4a6 -->

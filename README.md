@@ -1,19 +1,19 @@
-# Xavier TV Plus 1.9
+# Xavier TV Plus 1.10
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.9/XavierTV-1.9.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.10/XavierTV-1.10.apk)
 
 ## Novidades
 
-- Introduz a chave de Footballdata.io ou API-Football pelo telemóvel. Lê o QR da TV, compara as referências e confirma a validação na TV.
-- Footballdata.io como alternativa para futebol em direto quando faltam dados da ESPN. Atualizações desta fonte a cada dois minutos, sujeitas a plano, cobertura e quota.
-- Em Definições → Suporte → Menu técnico → Serviços opcionais, escolhe o serviço correspondente à tua chave.
+- Corrige a leitura das estatísticas da Footballdata.io quando a informação da partida vem agrupada em data.match.
+- Reconhece também a métrica xG enviada como xg.
+- Distingue erros de identificação da partida e apresenta códigos HTTP para ajudar no diagnóstico.
 
 ## Instalação
 
-Na versão 1.8, abre Definições → Sistema → Atualizações e confirma a instalação no Android. Também podes instalar o APK sobre a 1.8.
+Na versão 1.9, abre Definições → Sistema → Atualizações e confirma a instalação no Android. Mantém a chave já configurada.
 
-Os testes usaram chaves fictícias e respostas simuladas da Footballdata.io. A validação na Formuler com uma conta real continua pendente. A aplicação não fornece canais. Usa apenas conteúdos autorizados.
+Testado com respostas simuladas. A disponibilidade de estatísticas em direto depende da cobertura e do plano do serviço.
 
-SHA-256 `c75e4a0db4e57bd952f6081e70c346deda04b71ea22ac77e1914e7644a82c677`
+SHA-256 `a7ee7acb33dbdfbb1ef1f57e43fcd601e00d617248b5d407508cb7f4b7cc9b36`
 
-<!-- xavier 64 XavierTV-1.9.apk c75e4a0db4e57bd952f6081e70c346deda04b71ea22ac77e1914e7644a82c677 -->
+<!-- xavier 65 XavierTV-1.10.apk a7ee7acb33dbdfbb1ef1f57e43fcd601e00d617248b5d407508cb7f4b7cc9b36 -->

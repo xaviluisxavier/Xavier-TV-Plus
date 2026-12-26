@@ -1,7 +1,7 @@
 <!doctype html><html lang="pt-PT"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Xavier TV · Entrar</title>
 <style nonce="NONCEVALUE">
-*{box-sizing:border-box}body{margin:0;min-height:100svh;background:radial-gradient(ellipse at top right,#343048,transparent 65%),#101017;color:#fafaff;font:17px/1.45 system-ui;padding:6vh 6vw}main{max-width:430px;margin:auto}header{font-weight:800;letter-spacing:.13em}b{background:white;color:#101017;padding:.12em .4em;border-radius:6px}h1{font-size:clamp(26px,7vw,34px);line-height:1.15;letter-spacing:-.04em;margin:36px 0 16px}p,small{color:#d4d1e4}label{display:block;margin:16px 0;font-weight:550}input,button{width:100%;margin-top:7px;min-height:52px;padding:12px 14px;border:1px solid #736f83;border-radius:14px;font:inherit;background:#211f2d;color:white}button{background:white;color:#161420;font-weight:700;cursor:pointer}button:disabled{opacity:.55}input:focus-visible,button:focus-visible{outline:3px solid #b7caff;outline-offset:3px}#pin{font-size:26px;letter-spacing:.24em;text-align:center}#check{font-size:23px;letter-spacing:.1em}#status{margin-top:16px}small{display:block;margin-top:22px}#agree{width:22px;height:22px;min-height:0;vertical-align:middle;margin:0 6px 0 0}
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;min-height:100svh;background:radial-gradient(ellipse at top right,#343048,transparent 65%),#101017;color:#fafaff;font:17px/1.45 system-ui;padding:6vh 6vw}main{max-width:430px;margin:auto}header{font-weight:800;letter-spacing:.13em}b{background:white;color:#101017;padding:.12em .4em;border-radius:6px}h1{font-size:clamp(26px,7vw,34px);line-height:1.15;letter-spacing:-.04em;margin:36px 0 16px}p,small{color:#d4d1e4}label{display:block;margin:16px 0;font-weight:550}input,button{width:100%;margin-top:7px;min-height:52px;padding:12px 14px;border:1px solid #736f83;border-radius:14px;font:inherit;background:#211f2d;color:white}button{background:white;color:#161420;font-weight:700;cursor:pointer}button:disabled{opacity:.55}input:focus-visible,button:focus-visible{outline:3px solid #b7caff;outline-offset:3px}#pin{font-size:26px;letter-spacing:.24em;text-align:center}#check{font-size:23px;letter-spacing:.1em}#status{margin-top:16px}small{display:block;margin-top:22px}#agree{width:22px;height:22px;min-height:0;vertical-align:middle;margin:0 6px 0 0}
 </style>
 <main><header>XAVIER <b>TV</b></header><h1 id="title">Ligar dispositivo</h1>
 <form id="lookup" autocomplete="off" method="post"><label for="pin" id="pinLabel">Código da aplicação</label><input id="pin" inputmode="numeric" pattern="[0-9]{6}" maxlength="6" required placeholder="000000"><button id="next" disabled>Continuar</button></form>
@@ -25,6 +25,18 @@ async function post(name,data){
  if(!r.ok)throw Error(String(r.status));return r.json();
 }
 const fragment=location.hash.slice(1);history.replaceState(null,"","/");
+const pairKey=fragment.match(/^([0-9]{6})[.]([0-9a-f]{64})[.](fd|af)$/);
+const purpose=pairKey?pairKey[3]:"";
+if(purpose){
+ const provider=purpose==="fd"?"Footballdata.io":"API-Football";
+ document.title=el("title").textContent=provider;
+ for(const id of ["server","user"]){el(id).disabled=true;el(id).parentNode.hidden=true}
+ el("passLabel").textContent=t("Chave de API","API key");
+ el("pass").maxLength=253;el("pass").spellcheck=false;el("pass").autocapitalize="off";
+ el("submitBtn").textContent=t("Enviar chave para a TV","Send key to TV");
+ el("foot").textContent=t("Um envio · 3 minutos. Confirma o serviço e a referência na tua TV.","One transfer · 3 minutes. Check the service and reference on your TV.");
+ el("lookup").hidden=true;
+}
 const reset=()=>{el("account").reset();el("account").hidden=true;send=key=null};
 function expired(){reset();say(t("Código expirado. Abre um novo código na aplicação.","Code expired. Open a new code in the app."))}
 async function join(pin,expected){
@@ -43,17 +55,20 @@ el("lookup").onsubmit=e=>{e.preventDefault();join(el("pin").value)};
 el("account").onsubmit=async e=>{
  e.preventDefault();el("submitBtn").disabled=true;
  try{
-  const url=el("server").value.trim(),u=new URL(url),user=el("user").value.trim();
-  if(!user||u.username||u.password||u.search||u.hash||!/^https?:$/.test(u.protocol))throw Error("url");
+  const url=el("server").value.trim(),u=purpose?null:new URL(url),user=el("user").value.trim();
+  if(!purpose&&(!user||u.username||u.password||u.search||u.hash||!/^https?:$/.test(u.protocol)))throw Error("url");
+  const token=purpose?el("pass").value.trim().replace(/^Bearer +/i,""):"";
+  if(purpose&&!(purpose==="fd"?/^fd_[a-zA-Z0-9._-]{12,250}$/:/^[a-fA-F0-9]{32}$/).test(token))throw Error("key");
   const aes=await crypto.subtle.generateKey({name:"AES-GCM",length:256},true,["encrypt"]);
   const wrapped=await crypto.subtle.encrypt({name:"RSA-OAEP"},key,await crypto.subtle.exportKey("raw",aes)),iv=crypto.getRandomValues(new Uint8Array(12));
-  const data=enc.encode(JSON.stringify([url,user,el("pass").value]));
+  const data=enc.encode(JSON.stringify(purpose?["key19",purpose,token]:[url,user,el("pass").value]));
   const sealed=await crypto.subtle.encrypt({name:"AES-GCM",iv,additionalData:enc.encode(code)},aes,data);
   const packet=b64([...new Uint8Array(wrapped),...iv,...new Uint8Array(sealed)]);
-  await post("send",{code,send,packet});clearTimeout(timer);reset();say(t("Enviado. Confirma a conta na Xavier TV.","Sent. Confirm your account in Xavier TV."));
- }catch(err){say(err.message==="url"?t("Verifica o servidor e o utilizador.","Check server and username."):t("Envio falhou. Confirma a ligação e o código.","Could not send. Check connection and code."));el("submitBtn").disabled=false}
+  await post("send",{code,send,packet});clearTimeout(timer);reset();say(purpose?t("Confirma a chave na TV.","Confirm the key on your TV."):t("Enviado. Confirma a conta na Xavier TV.","Sent. Confirm your account in Xavier TV."));
+ }catch(err){say(err.message==="key"?t("Verifica a chave e o serviço escolhido.","Check your key and provider."):err.message==="url"?t("Verifica o servidor e o utilizador.","Check server and username."):t("Envio falhou. Confirma a ligação e o código.","Could not send. Check connection and code."));el("submitBtn").disabled=false}
 };
 if(!window.crypto?.subtle)say(t("Abre esta página em HTTPS num navegador atualizado.","Use HTTPS in an up-to-date browser."));
+else if(pairKey)join(pairKey[1],pairKey[2]);
 else if(/^[0-9]{6}\.[a-f0-9]{64}$/.test(fragment))join(...fragment.split("."));
 else el("next").disabled=false;
 window.addEventListener("pagehide",reset);

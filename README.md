@@ -1,20 +1,19 @@
-# Xavier TV Plus 1.15
+# Xavier TV Plus 1.16
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.15/XavierTV-1.15.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.16/XavierTV-1.16.apk)
 
 ## Novidades
 
-- Novo início de sessão no telemóvel, com opção de mostrar a palavra-passe, colar dados ou usar outro dispositivo.
-- Escolha do idioma em duas linhas e modo equilibrado automático na primeira configuração móvel.
-- Barra inferior com Início, TV, Filmes, Séries e Perfil.
-- No vídeo, desliza na vertical à esquerda para ajustar o brilho ou à direita para ajustar o volume. Desliza para cima no centro para abrir as ações.
+- Regresso ao visual da 1.14, com os fundos e menus originais e sem a barra inferior.
+- Letras, margens e botões ajustados em telemóveis. A escolha de idioma passa a ocupar duas linhas.
+- Mantêm-se os gestos de brilho e volume da 1.15.
 
 ## Instalação
 
 Abre Definições → Sistema → Atualizações e confirma a instalação no Android.
 
-Testes locais de lógica, navegação e gestos. A apresentação em dispositivos físicos ainda requer validação.
+Testes locais de lógica, tamanhos e navegação. Falta validação visual em equipamento físico.
 
-SHA-256 `31ece90c75e1d68a39876dfe19cb8008579c8f6a3a031dd4cdfcd104c154475f`
+SHA-256 `29171dad70e1c0f3b1eeaca9820d44418cf8b353f72f67981a64b71c95e2f78b`
 
-<!-- xavier 70 XavierTV-1.15.apk 31ece90c75e1d68a39876dfe19cb8008579c8f6a3a031dd4cdfcd104c154475f -->
+<!-- xavier 71 XavierTV-1.16.apk 29171dad70e1c0f3b1eeaca9820d44418cf8b353f72f67981a64b71c95e2f78b -->

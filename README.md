@@ -1,20 +1,20 @@
-# Xavier TV Plus 1.18
+# Xavier TV Plus 1.19
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.18/XavierTV-1.18.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.19/XavierTV-1.19.apk)
 
 ## Novidades
 
-- Menos trabalho repetido ao reutilizar o leitor durante a mudança de canal.
-- Cancelamento de tarefas pendentes do guia e de leituras de imagens desnecessárias.
-- Menos cópias de imagens em memória e reutilização de etiquetas de canais e categorias.
-- Pesquisa mais leve em listas sem canais ocultos. Mantêm-se o design e os parâmetros de reprodução da 1.17.
+- Monitorização partilhada e adaptativa durante a reprodução. Gestão da memória de acordo com o dispositivo.
+- Leitura incremental de categorias Xtream e índice de pesquisa local para listas grandes.
+- Histórico de qualidade e cache paginada de canais em SQLite. Cancelamento de tarefas desnecessárias.
+- Perfis de arranque e de execução incluídos no APK. Mantém-se o design da 1.18.
 
 ## Instalação
 
 Abre Definições → Sistema → Atualizações e confirma a instalação no Android.
 
-Testes locais de lógica e processamento de etiquetas. O desempenho da reprodução em equipamento físico ainda requer medição.
+Testes locais de lógica, pesquisa e perfis. Arranque, migração e reprodução em dispositivos físicos ainda requerem validação.
 
-SHA-256 `9dba75e710e1876df490da1f86834a51623b36da8f141b4da7b9373f7df547d8`
+SHA-256 `b8ed450e316a32c22556f83d4228c3927b17afb86413a523a59521ea4fe4f95b`
 
-<!-- xavier 73 XavierTV-1.18.apk 9dba75e710e1876df490da1f86834a51623b36da8f141b4da7b9373f7df547d8 -->
+<!-- xavier 74 XavierTV-1.19.apk b8ed450e316a32c22556f83d4228c3927b17afb86413a523a59521ea4fe4f95b -->

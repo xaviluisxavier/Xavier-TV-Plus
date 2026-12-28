@@ -1,20 +1,20 @@
-# Xavier TV Plus 1.24
+# Xavier TV Plus 1.25
 
-[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.24/XavierTV-1.24.apk)
+[Descarregar o APK assinado](https://github.com/xaviluisxavier/Xavier-TV-Plus/releases/download/v1.25/XavierTV-1.25.apk)
 
 ## Novidades
 
-- Pesquisa incremental de canais, com filtragem de listas grandes em segundo plano.
-- Reutilização de dados de qualidade, perfis e textos do leitor.
-- Histórico de filmes e séries com gravação dos valores alterados.
-- Mantém o design e as regras de reprodução da 1.23.
+- As estatísticas mostram os FPS entregues pelo leitor, distintos da frequência do ecrã.
+- Nos emuladores detetados, a app mantém a frequência do sistema e dá prioridade a descodificadores compatíveis com aceleração declarada.
+- Em direto com um ecrã, perdas persistentes com reserva suficiente podem acionar uma tentativa de recuperação da faixa de vídeo por abertura de canal no emulador.
+- A Formuler mantém as regras de reprodução anteriores.
 
 ## Instalação
 
 Abre Definições → Sistema → Atualizações e confirma a instalação no Android.
 
-Testes locais de lógica, pesquisa, buffer, cadência e assinatura. Mantêm-se os perfis de arranque anteriores. Ganhos reais ainda por validar nos dispositivos.
+Testes locais com contadores simulados e verificação de assinatura. A deteção de emuladores e os ganhos de fluidez precisam de validação nos dispositivos.
 
-SHA-256 `c7dca1c9d1cdcd0a2f19cfbf10b81708345513e3255cf3fb535058c6c065dd3c`
+SHA-256 `8d94903f8852c5a7ad973b81478fa536661e3d31f328880bb563cc0567e20986`
 
-<!-- xavier 79 XavierTV-1.24.apk c7dca1c9d1cdcd0a2f19cfbf10b81708345513e3255cf3fb535058c6c065dd3c -->
+<!-- xavier 80 XavierTV-1.25.apk 8d94903f8852c5a7ad973b81478fa536661e3d31f328880bb563cc0567e20986 -->
